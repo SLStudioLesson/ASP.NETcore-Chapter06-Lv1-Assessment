@@ -1,0 +1,39 @@
+﻿@page
+@model Chapter2Assessment.Pages.IndexModel
+@{
+    ViewData["Title"] = "読書リスト";
+}
+
+<div class="text-center">
+    <h1 class="display-4">読書リスト</h1>
+    <table class="table table-dark table-striped table-hover">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>タイトル</th>
+                <th>読書状態</th>
+                <th>削除</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row"></th>
+                <td></td>
+                <td>
+                    <form method="post">
+                        <input type="hidden" name="Id" value="" />
+                        <button type="submit" class="btn btn-primary" formaction="">
+                            読了にする
+                        </button>
+                    </form>
+                </td>
+                <td>
+                    <form method="post">
+                        <input type="hidden" name="Id" value="" />
+                        <button type="submit" class="btn btn-danger" formaction="">削除</button>
+                    </form>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
